@@ -16,6 +16,7 @@ The demo contains the following applications:
 ## Other Demos
 - [text-io-web-example](http://text-io-web-example.beryx.org/releases/latest/) - shows how to integrate a WebTextTerminal into a web application
 - [text-io-chart-demo](https://github.com/beryx-gist/text-io-chart-demo) - shows how to draw charts while using Text-IO.
+- [text-io-swing-handler](https://github.com/beryx-gist/text-io-swing-handler) - shows how to register handlers for the up and down arrow keys in order to scroll through available choices.
 
 ## Projects
 - [BootHub](http://boothub.org) - a tool that helps software developers to bootstrap their projects by generating project skeletons based on various templates. By using Text-IO, it is able to offer both a command-line (CLI) and a web interface.
