@@ -18,6 +18,7 @@ The demo contains the following applications:
 - [text-io-chart-demo](https://github.com/beryx-gist/text-io-chart-demo) - shows how to draw charts while using Text-IO.
 - [text-io-multiterm](https://github.com/beryx-gist/text-io-multiterm) - shows how to start two SwingTextTerminals.
 - [text-io-swing-handler](https://github.com/beryx-gist/text-io-swing-handler) - shows how to register handlers for the up and down arrow keys in order to scroll through available choices.
+- [text-io-robot](https://github.com/beryx-gist/text-io-robot) - shows how to simulate keyboad input.
 
 ## Projects
 - [BootHub](http://boothub.org) - a tool that helps software developers to bootstrap their projects by generating project skeletons based on various templates. By using Text-IO, it is able to offer both a command-line (CLI) and a web interface.
